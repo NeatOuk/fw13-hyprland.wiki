@@ -6,7 +6,8 @@
 |---|---|
 | **Framework Laptop 13, AMD Ryzen AI 300** (HX 370 / 365 / 350) | ✅ The target: tested on an HX 370 (Radeon 890M, MediaTek MT7925 Wi-Fi/BT) |
 | Framework Laptop 13, AMD Ryzen 7040 | ⚠️ Should work (same EC, `framework_tool` and AMD stack), not tested |
-| Framework 13 Intel, Framework 12/16, other laptops | ❌ Not supported: no Intel tuning; the Framework-only parts are hidden or skipped elsewhere |
+| Framework 13 Intel, Framework 12, Framework 16 | 🤝 Not supported yet: no Intel tuning, nothing tested on the 12 or 16. **Pull requests are welcome**: see [CONTRIBUTING.md](https://github.com/NeatOuk/fw13-hyprland/blob/main/CONTRIBUTING.md) |
+| Other laptops | ❌ Not supported: the Framework-only parts are hidden or skipped |
 
 ## Fedora
 
